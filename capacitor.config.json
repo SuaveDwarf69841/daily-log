@@ -1,0 +1,7 @@
+{
+  "appId": "app.dailylog.tracker",
+  "appName": "Daily Log",
+  "webDir": "www",
+  "backgroundColor": "#120e1f",
+  "android": { "allowMixedContent": false }
+}
